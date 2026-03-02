@@ -1,0 +1,15 @@
+# Python / Flask
+env/
+__pycache__/
+*.pyc
+instance/
+*.sqlite
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# OS / IDE
+.DS_Store
+.vscode/
